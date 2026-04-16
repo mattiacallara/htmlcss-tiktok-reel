@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* tag overrides */
+
+body {
+    position: relative;
+    min-width: 400px;
+    max-width: 512px;
+    height: 100vh;
+    font-family: 'TikTok Sans', sans-serif;
+    color: white;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* header */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    
+}
+
+
+.icon-header {
+    width: 24px;
+    height: 24px;
+}
+
+header nav ul {
+    display: flex;
+    gap: 12px; 
+    height: 100%;      
+}
+
+header .new {
+    position: relative;
+}
+
+header .new::after {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+
+    content: '';
+    display: block;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: crimson;
+
+}
+
+
+
+
+/* main */
+
+main {
+    height: 100%;
+}
+
+.sidebar {
+    position: absolute;
+}
+
+footer {
+    position: absolute;
+    
+}
+
+
