@@ -19,6 +19,12 @@ a {
     text-decoration: none;
 }
 
+button {
+    border: none;
+    background: none;
+    color: white;
+}
+
 li {
     list-style: none;
 }
@@ -32,6 +38,11 @@ video {
     display: block;
 }
 
+img {
+    width: 100%;
+    /* display: block; */
+    border-radius: 50%;
+}
 /* header */
 
 header {
@@ -42,14 +53,12 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 16px;
+    padding: 30px
     
 }
 
-
-.icon-header {
-    width: 24px;
-    height: 24px;
+header > i {
+    font-size: x-large;
 }
 
 header nav ul {
@@ -76,6 +85,15 @@ header .new::after {
 
 }
 
+header .current::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 60%;
+    background-color: white;
+    margin: auto;
+    margin-top: 6px;
+}
 
 
 
@@ -87,11 +105,62 @@ main {
 
 .sidebar {
     position: absolute;
+    right: 0;
+    top: 40%;
+    z-index: 1;
 }
+
+.sidebar button i {
+    font-size: x-large;
+}
+
+.sidebar .user-pic {
+    position: relative;
+    width: 50px;
+    border-radius: 50%;
+
+}
+
+.sidebar .user-pic #follow {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    translate: -50% 50%;
+    z-index: 1;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 18px;
+    height: 18px;
+    
+    border-radius: 50%;
+    background-color: red;
+
+}
+
+
+.sidebar button {
+    display: block;
+    margin: 0 auto;
+    margin-top: 30px;
+    width: 24 px;
+    height: 24px;
+}
+
+/*footer*/
+
 
 footer {
     position: absolute;
-    
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
 }
 
+footer nav {
+    background-color: black;
+}
 
