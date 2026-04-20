@@ -3,6 +3,11 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+html {
+    width: 512px;
+}
+
 /* tag overrides */
 
 body {
@@ -199,3 +204,23 @@ footer nav #add {
     padding: 4px 10px;
     box-shadow: -4px 0px cyan, 4px 0px fuchsia
 }
+
+footer nav ul li:nth-child(4) {
+    position: relative;
+}
+
+footer nav ul li:nth-child(4)::after {
+    position: absolute;
+    content: '19';
+    top: 0;
+    right: 0;
+    padding: 1px 3px;
+    
+    font-size: small;
+    border-radius: 50%;
+    color: white;
+    
+    background-color: crimson;
+    translate: -120% -50%;
+} 
+    
